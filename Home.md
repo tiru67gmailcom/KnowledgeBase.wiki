@@ -10,6 +10,6 @@ Part one of the project, citing the number or all of the subtypes, is done with 
 Complexity Analysis:  
 Question 1: O(E+V)  
 Question 2: O(V)  
-Question 3: 
+Question 3: O(E+V)*S where S is the shortest distance to one of the ancestor
 	
 Finally our main tests all three parts of the project. The main can be slightly changed to work on any txt file. Our current program will easily be incorporated into future projects.
