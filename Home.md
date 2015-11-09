@@ -5,6 +5,12 @@ For our project, creating a knowledge base required making a graph. We had to ch
 	
 The project consists of 3 classes: Neighbor, Vertex, and Graph. When making the graph the program reads in a txt file or an input form stdin. By having both, it gives us more flexibility when using this program for future projects. When a word is read into the program it is added to the adjacency list and connects to its neighbors. 
 	
-Part one of the project, citing the number or all of the subtypes, is done with two of our methods, cite and citeAll. Both methods use recursion to find the subtypes. The second part of the project, finding the most diverse sub-species, is accomplished by using our mostDiverse method. This method compares the number of neighbors of every vertex and returns the one with the highest number. Part three of the project, finding the lowest ancestor uses three methods: lowestCommonAncestor, getCommonAncestor, and BFS. We use a BFS to search through the graph to set the parent attribute of the vertices. 
+Part one of the project, citing the number or all of the subtypes, is done with two of our methods, cite and citeAll. Both methods use recursion to find the subtypes. The second part of the project, finding the most diverse sub-species, is accomplished by using our mostDiverse method. This method compares the number of neighbors of every vertex and returns the one with the highest number. Part three of the project, finding the lowest ancestor uses three methods: lowestCommonAncestor, getCommonAncestor, and BFS. We use a BFS to search through the graph to set the parent attribute of the vertices.
+
+Complexity Analysis:
+
+Question 1: O(E+V)
+Question 2: O(V)
+Question 3: 
 	
 Finally our main tests all three parts of the project. The main can be slightly changed to work on any txt file. Our current program will easily be incorporated into future projects.
