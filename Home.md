@@ -7,6 +7,12 @@ The project consists of 3 classes: Neighbor, Vertex, and Graph. When making the 
 	
 Part one of the project, citing the number or all of the subtypes, is done with two of our methods, cite and citeAll. Both methods use recursion to find the subtypes. The second part of the project, finding the most diverse sub-species, is accomplished by using our mostDiverse method. This method compares the number of neighbors of every vertex and returns the one with the highest number. Part three of the project, finding the lowest ancestor uses three methods: lowestCommonAncestor, getCommonAncestor, and BFS. We use a BFS to search through the graph to set the parent attribute of the vertices.
 
+Part3 IDEA:
+find the shortest path to s2 from s1
+traverse back from the s2 to source s1 and from every ancestor try finding the path to s3 if exists
+if exists then that is the lowest common ancestor.
+
+
 Complexity Analysis:  
 Question 1: O(E+V)  
 Question 2: O(V)  
