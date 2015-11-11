@@ -9,8 +9,7 @@ Part one of the project, citing the number or all of the subtypes, is done with 
 
 Part3 IDEA:
 find the shortest path to s2 from s1
-traverse back from the s2 to source s1 and from every ancestor try finding the path to s3 if exists
-if exists then that is the lowest common ancestor.
+traverse back from s2 to source s1 and from every parent try finding s3 if exists then that parent is the lowest common ancestor.
 
 
 Complexity Analysis:  
